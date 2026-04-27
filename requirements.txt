@@ -1,0 +1,8 @@
+# Phone Monitor — Python dependencies
+# Install with: pip install -r requirements.txt
+
+ultralytics>=8.2.0       # YOLOv8 (auto-downloads weights on first run)
+opencv-python-headless>=4.9.0  # Camera capture (no GTK needed)
+numpy>=1.26.0            # Array operations
+torch>=2.2.0             # Deep learning backend
+pillow>=10.0.0           # Image handling for tkinter display
